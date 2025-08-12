@@ -1,0 +1,16 @@
+1.Given a string “India is my country and all Indians are my brothers and sisters”. 
+a) Find the first occurrence of i
+b) Find the next occurrence of i
+c) Find the last occurrence of i
+d) Find a substring starting from index 2 and ending at 7
+e) Find the length of the string
+f) Convert the string to uppercase and lowercase
+g) Concatenate the first 3 index of uppercase to last 3 index of lowercase For example: INDers
+h) Fetch a character at index 8 from the string
+i) Replace ‘s’ by ‘p’ in the string 
+
+2.Given Strings str1= ”This is Beautiful world.” str2=”I live in this.”
+a)Find the length of the string str1 and str2 and concatenate and form string str3
+which is “This is Beautiful world. And I live in this”
+b)Take str1 as input. Convert it in to character array and check how many times character ‘i’ occurs in it and display the number of time of occurrence
+c)Use str2 and find substring live…fetch it and display (Use inbuilt function)

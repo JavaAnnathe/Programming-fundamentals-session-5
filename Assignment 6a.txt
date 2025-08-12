@@ -1,0 +1,4 @@
+2.There are two matrices A and B.A has 
+few elements [27 25 35, 45 67 38, 16 17 18] and
+B has few elements [20 2 2,3 4 5, 5 6 7]. It is 3*3 matrix. 
+Find the sum of the matrices. 
